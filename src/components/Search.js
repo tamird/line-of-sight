@@ -379,12 +379,11 @@ function Info({ address }) {
 				<a
 					target="_"
 					className="dark-blue no-underline"
-					href="https://www1.nyc.gov/site/doitt/initiatives/3d-building.page"
+					href="https://github.com/meshcenter/mesh-api#line-of-sight"
 				>
-					NYC 3D Building Model
+					mesh-api
 				</a>{" "}
-				to check if your roof can connect to nearby nodes. Results are
-				not 100% accurate!
+				to check if your roof can connect to nearby nodes.
 			</p>
 		</div>
 	);
